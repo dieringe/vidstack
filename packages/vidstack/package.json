@@ -68,7 +68,7 @@
     "media-icons": "^1.1.5",
     "postcss": "^8.4.41",
     "rimraf": "^3.0.2",
-    "rollup": "^4.20.0",
+    "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.1.1",
     "rollup-pluginutils": "^2.8.2",
     "solid-js": "^1.8.19",

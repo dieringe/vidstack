@@ -51,7 +51,7 @@
     "react-dom": "^19.0.0",
     "remotion": "4.0.193",
     "rimraf": "^3.0.2",
-    "rollup": "^4.20.0",
+    "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.1.1",
     "tslib": "^2.6.3",
     "tsx": "^4.16.5",
